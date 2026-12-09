@@ -1,0 +1,65 @@
+{
+ "fetched_utc": "2026-12-09T03:42:40+00:00",
+ "start": "2020-01-01",
+ "agsi_recent": [
+  {
+   "try": 1,
+   "status": 200,
+   "rows": 20,
+   "head": ""
+  }
+ ],
+ "agsi_pages": [
+  {
+   "page": 1,
+   "status": 200,
+   "len": 147045
+  },
+  {
+   "page": 2,
+   "status": 200,
+   "len": 146218
+  },
+  {
+   "page": 3,
+   "status": 200,
+   "len": 146146
+  },
+  {
+   "page": 4,
+   "status": 200,
+   "len": 145679
+  },
+  {
+   "page": 5,
+   "status": 200,
+   "len": 144986
+  },
+  {
+   "page": 6,
+   "status": 200,
+   "len": 143127
+  },
+  {
+   "page": 7,
+   "status": 200,
+   "len": 143012
+  },
+  {
+   "page": 8,
+   "status": 200,
+   "len": 143114
+  },
+  {
+   "page": 9,
+   "status": 200,
+   "len": 63509
+  }
+ ],
+ "agsi": {
+  "status": 200,
+  "rows": 2553,
+  "key_set": false,
+  "last_page": 9
+ }
+}

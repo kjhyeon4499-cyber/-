@@ -1,0 +1,10 @@
+{
+ "base": "https://api.raporty.pse.pl/api",
+ "fetched_utc": "2026-12-09T03:42:38+00:00",
+ "status": 404,
+ "content_type": "application/json; charset=utf-8",
+ "head": "{\"error\":{\"code\":\"EntityNotFound\",\"message\":\"Invalid Entity path: .\",\"status\":404}}",
+ "metadata_status": 404,
+ "metadata_head": "{\"error\":{\"code\":\"EntityNotFound\",\"message\":\"Invalid Entity path: $metadata.\",\"status\":404}}",
+ "entities": []
+}

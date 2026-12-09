@@ -1,0 +1,95 @@
+{
+ "fetched_utc": "2026-12-07T18:07:36+00:00",
+ "log": [
+  {
+   "tag": "ttf cookies",
+   "names": [
+    "__cf_bm",
+    "_cfuvid"
+   ]
+  },
+  {
+   "tag": "ttf page",
+   "status": 200,
+   "len": 121968,
+   "productId": [
+    "4331"
+   ],
+   "hubId": [
+    "7979"
+   ]
+  },
+  {
+   "tag": "ttf",
+   "pid": 4331,
+   "hid": 7979,
+   "try": 1,
+   "status": 403,
+   "len": 4540,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+  },
+  {
+   "tag": "ttf",
+   "pid": 4331,
+   "hid": 7979,
+   "try": 2,
+   "status": 403,
+   "len": 4540,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+  },
+  {
+   "tag": "ttf",
+   "pid": 4331,
+   "hid": 7979,
+   "try": 3,
+   "status": 403,
+   "len": 4540,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+  },
+  {
+   "tag": "eua cookies",
+   "names": [
+    "__cf_bm",
+    "_cfuvid"
+   ]
+  },
+  {
+   "tag": "eua page",
+   "status": 200,
+   "len": 91947,
+   "productId": [
+    "390"
+   ],
+   "hubId": [
+    "564"
+   ]
+  },
+  {
+   "tag": "eua",
+   "pid": 390,
+   "hid": 564,
+   "try": 1,
+   "status": 403,
+   "len": 4540,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+  },
+  {
+   "tag": "eua",
+   "pid": 390,
+   "hid": 564,
+   "try": 2,
+   "status": 403,
+   "len": 4540,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+  },
+  {
+   "tag": "eua",
+   "pid": 390,
+   "hid": 564,
+   "try": 3,
+   "status": 403,
+   "len": 4540,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+  }
+ ]
+}
