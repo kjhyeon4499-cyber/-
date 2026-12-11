@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T07:17:46+00:00",
+ "fetched_utc": "2026-12-11T07:16:07+00:00",
  "log": [
   {
    "tag": "ttf cookies",
@@ -11,7 +11,7 @@
   {
    "tag": "ttf page",
    "status": 200,
-   "len": 122308,
+   "len": 123375,
    "productId": [
     "4331"
    ],
@@ -56,7 +56,7 @@
   {
    "tag": "eua page",
    "status": 200,
-   "len": 92287,
+   "len": 93354,
    "productId": [
     "390"
    ],
