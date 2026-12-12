@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T07:09:26+00:00",
+ "fetched_utc": "2026-12-12T06:53:15+00:00",
  "source": "PSE raporty.pse.pl API unav-pk5l (Plan Koordynacyjny 5-letni, Remonty)",
  "reason_codes": {
   "RK": "대정비",
@@ -7,7 +7,7 @@
   "RB": "일상 정비",
   "RA": "긴급 정비"
  },
- "rows_total": 247,
+ "rows_total": 252,
  "y2027": [
   {
    "plant": "Pątnów 2",
@@ -131,17 +131,6 @@
    "published": "2024-07-02 12:24:10.402"
   },
   {
-   "plant": "Pątnów 2",
-   "unit": "PAT24S09",
-   "type": "POS",
-   "reason": "WE",
-   "reason_ko": "WE",
-   "state": "AK",
-   "start": "2026-12-05 00:25:00",
-   "end": "2027-01-01 00:00:00",
-   "published": "2026-12-05 01:16:14.525"
-  },
-  {
    "plant": "Połaniec",
    "unit": "POL_4S05",
    "type": "POS",
@@ -184,6 +173,17 @@
    "start": "2026-12-10 22:21:00",
    "end": "2027-01-01 00:00:00",
    "published": "2026-12-10 23:36:17.552"
+  },
+  {
+   "plant": "Pątnów 2",
+   "unit": "PAT24S09",
+   "type": "POS",
+   "reason": "WE",
+   "reason_ko": "WE",
+   "state": "AK",
+   "start": "2026-12-16 00:15:00",
+   "end": "2027-01-01 00:00:00",
+   "published": "2026-12-11 09:59:17.434"
   },
   {
    "plant": "Opole",
@@ -1834,8 +1834,8 @@
    "reason_ko": "일상 정비",
    "state": "AK",
    "start": "2026-12-02 00:00:00",
-   "end": "2026-12-14 00:00:00",
-   "published": "2026-12-04 11:10:15.468"
+   "end": "2026-12-17 00:00:00",
+   "published": "2026-12-11 12:31:27.393"
   },
   {
    "plant": "Kozienice 1",
@@ -2142,8 +2142,8 @@
    "reason_ko": "WE",
    "state": "AK",
    "start": "2026-12-05 00:25:00",
-   "end": "2027-01-01 00:00:00",
-   "published": "2026-12-05 01:16:14.525"
+   "end": "2026-12-13 16:00:00",
+   "published": "2026-12-11 09:46:24.558"
   },
   {
    "plant": "Żarnowiec",
@@ -2461,8 +2461,8 @@
    "reason_ko": "긴급 정비",
    "state": "AK",
    "start": "2026-12-09 01:18:00",
-   "end": "2026-12-15 00:00:00",
-   "published": "2026-12-09 08:56:17.285"
+   "end": "2026-12-12 15:00:00",
+   "published": "2026-12-11 09:01:23.737"
   },
   {
    "plant": "Opole",
@@ -2725,8 +2725,8 @@
    "reason_ko": "WE",
    "state": "AK",
    "start": "2026-12-11 00:18:00",
-   "end": "2026-12-21 00:00:00",
-   "published": "2026-12-11 01:06:22.223"
+   "end": "2026-12-11 10:00:00",
+   "published": "2026-12-11 09:56:17.814"
   },
   {
    "plant": "EC Wrotków",
@@ -2736,8 +2736,8 @@
    "reason_ko": "일상 정비",
    "state": "AK",
    "start": "2026-12-11 06:10:00",
-   "end": "2026-12-12 23:45:00",
-   "published": "2026-12-11 07:18:30.144"
+   "end": "2026-12-11 15:40:00",
+   "published": "2026-12-11 16:53:17.306"
   },
   {
    "plant": "Kozienice 1",
@@ -2757,31 +2757,42 @@
    "reason": "WE",
    "reason_ko": "WE",
    "state": "AK",
-   "start": "2026-12-11 22:00:00",
-   "end": "2026-12-14 00:00:00",
-   "published": "2026-12-09 12:45:23.355"
+   "start": "2026-12-11 22:12:00",
+   "end": "2026-12-13 12:00:00",
+   "published": "2026-12-11 22:30:22.624"
   },
   {
-   "plant": "Bełchatów",
-   "unit": "BEL 4-08",
+   "plant": "Jaworzno 3",
+   "unit": "JW3_2S05",
    "type": "POS",
-   "reason": "RB",
-   "reason_ko": "일상 정비",
+   "reason": "RA",
+   "reason_ko": "긴급 정비",
    "state": "AK",
-   "start": "2026-12-12 00:00:00",
+   "start": "2026-12-11 23:00:00",
    "end": "2026-12-14 00:00:00",
-   "published": "2026-12-09 08:39:16.324"
+   "published": "2026-12-11 23:21:22.598"
   },
   {
-   "plant": "Opole",
-   "unit": "OPL 4-03",
+   "plant": "Elektrownia Gryfino",
+   "unit": "EGF_4S09",
    "type": "POS",
    "reason": "WE",
    "reason_ko": "WE",
    "state": "AK",
    "start": "2026-12-12 00:00:00",
+   "end": "2026-12-13 12:00:00",
+   "published": "2026-12-11 09:02:22.654"
+  },
+  {
+   "plant": "Jaworzno 3",
+   "unit": "JW3_2S01",
+   "type": "POS",
+   "reason": "WE",
+   "reason_ko": "WE",
+   "state": "AN",
+   "start": "2026-12-12 00:00:00",
    "end": "2026-12-21 00:00:00",
-   "published": "2026-12-07 09:11:12.240"
+   "published": "2026-12-11 23:25:21.816"
   },
   {
    "plant": "Opole",
@@ -2789,10 +2800,10 @@
    "type": "POS",
    "reason": "WE",
    "reason_ko": "WE",
-   "state": "AK",
+   "state": "AN",
    "start": "2026-12-12 00:00:00",
    "end": "2026-12-21 00:00:00",
-   "published": "2026-12-10 09:11:17.465"
+   "published": "2026-12-11 09:01:30.236"
   },
   {
    "plant": "Połaniec",
@@ -2812,9 +2823,31 @@
    "reason": "RB",
    "reason_ko": "일상 정비",
    "state": "AK",
-   "start": "2026-12-12 00:00:00",
+   "start": "2026-12-12 00:05:00",
    "end": "2026-12-14 00:00:00",
-   "published": "2026-12-09 09:15:32.260"
+   "published": "2026-12-12 00:39:22.362"
+  },
+  {
+   "plant": "Bełchatów",
+   "unit": "BEL 4-08",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2026-12-12 00:07:00",
+   "end": "2026-12-14 00:00:00",
+   "published": "2026-12-12 00:30:22.484"
+  },
+  {
+   "plant": "Opole",
+   "unit": "OPL 4-03",
+   "type": "POS",
+   "reason": "WE",
+   "reason_ko": "WE",
+   "state": "AK",
+   "start": "2026-12-12 00:08:00",
+   "end": "2026-12-15 00:00:00",
+   "published": "2026-12-12 00:33:22.449"
   },
   {
    "plant": "Łaziska 3",
@@ -2823,9 +2856,20 @@
    "reason": "RB",
    "reason_ko": "일상 정비",
    "state": "AK",
-   "start": "2026-12-12 00:00:00",
+   "start": "2026-12-12 00:13:00",
    "end": "2026-12-14 00:00:00",
-   "published": "2026-12-09 09:15:18.625"
+   "published": "2026-12-12 00:37:22.331"
+  },
+  {
+   "plant": "Kozienice 2",
+   "unit": "KOZ24S09",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2026-12-12 00:15:00",
+   "end": "2026-12-13 12:00:00",
+   "published": "2026-12-12 00:20:25.261"
   },
   {
    "plant": "Porąbka Żar",
@@ -2872,6 +2916,17 @@
    "published": "2026-12-09 12:05:16.598"
   },
   {
+   "plant": "Pątnów 2",
+   "unit": "PAT24S09",
+   "type": "POS",
+   "reason": "WE",
+   "reason_ko": "WE",
+   "state": "AK",
+   "start": "2026-12-16 00:15:00",
+   "end": "2027-01-01 00:00:00",
+   "published": "2026-12-11 09:59:17.434"
+  },
+  {
    "plant": "Opole",
    "unit": "OPL 4-06",
    "type": "POS",
@@ -2899,7 +2954,17 @@
   {
    "from": "2026-12-01",
    "to": "2026-12-16",
-   "rows": 97
+   "rows": 100
+  },
+  {
+   "from": "2026-12-01",
+   "to": "2026-12-08",
+   "rows": 49
+  },
+  {
+   "from": "2026-12-08",
+   "to": "2026-12-16",
+   "rows": 53
   },
   {
    "from": "2026-12-16",
