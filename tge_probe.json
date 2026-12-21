@@ -1,62 +1,25 @@
 {
-  "generated": "2026-12-21 00:07 UTC",
+  "generated": "2026-12-21 06:29 UTC",
   "pages": [
     {
       "id": "gas_rdn",
       "url": "https://tge.pl/gaz-rdn",
-      "status": 200,
-      "len": 70961,
-      "tables": 2,
-      "title": "TGE - Rynek Dnia Następnego",
-      "csv_xlsx_links": [],
-      "hits": [
-        "weekendowe). Zmiany na tym rynku obrazowane są przez indeks TGEgasDA. Dni i godziny obrotu Poniedziałek - Niedziela 9:00 - 15:30 Poprzednia sesja Następna sesja Indeksy dla dostawy w dniu 21-12-2026 Zamów dan",
-        "la Wykres Indeks Kurs (PLN/MWh) Zmiana Wolumen (MWh) Zmiana TGEgasDA 338,81 4.89% 101280 273.45% TGEsgtDA - - 0 - TGEglwDA - - 0 - Kontrakty zawarte w dniu 20-12-2026 Zamów dane Kontrakt Kurs min (PLN/MWh) Ku",
-        "weekendowe). Zmiany na tym rynku obrazowane są przez indeks TGEgasDA. Dni i godziny obrotu Poniedziałek - Niedziela 9:00 - 15:30 Poprzednia sesja Następna sesja Indeksy dla dostawy w dniu 21-12-2026 Zamów d",
-        "la Wykres Indeks Kurs (PLN/MWh) Zmiana Wolumen (MWh) Zmiana TGEgasDA 338,81 4.89% 101280 273.45% TGEsgtDA - - 0 - TGEglwDA - - 0 - Kontrakty zawarte w dniu 20-12-2026 Zamów dane Kontrakt Kurs min (PLN/MWh) ",
-        "ontrakt Kurs min (PLN/MWh) Kurs max (PLN/MWh) Wolumen (MWh) GAS_BASE_21-12-26 337,00 342,00 101280 SGT_BASE_21-12-26 - - 0 GLW_BASE_21-12-26 - - 0 Legenda Data Oznacza dobę obrotu Indeksy TGEgasDA (PLN/MWh) ś",
-        "ni ważony wolumenem kurs transakcji na RDNg dla instrumentu GAS_BASE dla danego dnia dostawy TGEsgtDA (PLN/MWh) średni ważony wolumenem kurs transakcji na RDNg dla instrumentu SGT_BASE dla danego dnia dostawy",
-        "a dostawy w dniu 21-12-2026 Zamów dane Tabela Wykres Indeks Kurs (PLN/MWh) Zmiana Wolumen (MWh) Zmiana TGEgasDA 338,81 4.89% 101280 273.45% TGEsgtDA - - 0 - TGEglwDA - - 0 - Kontrakty zawarte w dniu 20-12",
-        "0 - Kontrakty zawarte w dniu 20-12-2026 Zamów dane Kontrakt Kurs min (PLN/MWh) Kurs max (PLN/MWh) Wolumen (MWh) GAS_BASE_21-12-26 337,00 342,00 101280 SGT_BASE_21-12-26 - - 0 GLW_BASE_21-12-26 - - 0 Legen",
-        "awy w dniu 21-12-2026 Zamów dane Tabela Wykres Indeks Kurs (PLN/MWh) Zmiana Wolumen (MWh) Zmiana TGEgasDA 338,81 4.89% 101280 273.45% TGEsgtDA - - 0 - TGEglwDA - - 0 - Kontrakty zawarte w dniu 20-12-2026 Zam",
-        "kty zawarte w dniu 20-12-2026 Zamów dane Kontrakt Kurs min (PLN/MWh) Kurs max (PLN/MWh) Wolumen (MWh) GAS_BASE_21-12-26 337,00 342,00 101280 SGT_BASE_21-12-26 - - 0 GLW_BASE_21-12-26 - - 0 Legenda Data Oznac"
-      ]
+      "error": "ConnectionError"
     },
     {
       "id": "power_rdn",
       "url": "https://tge.pl/energia-elektryczna-rdn",
-      "status": 200,
-      "len": 388026,
-      "tables": 1,
-      "title": "TGE - Rynek Dnia Następnego",
-      "csv_xlsx_links": [],
-      "hits": [
-        "736,00 658,87 1 103,875 1 103,875 1 090,600 Legenda Indeksy TGeBase &ndash; średnia arytmetyczna ze średnich ważonych cen godzinowych danej doby dostawy (od 00:00 do 24:00), kalkulowanych na podstawie wszyst",
-        "łe Fixing II Łącznie notowania Data dostawy Typ instrumentu Kurs [PLN/MWh] Wolumen [MW] Kurs (średnioważony) [PLN/MWh] Wolumen [MW] Kurs jednolity [EUR/MWh] Kurs jednolity [PLN/MWh] Wolumen [MW] Wolumen k",
-        "ia Data dostawy Typ instrumentu Kurs [PLN/MWh] Wolumen [MW] Kurs (średnioważony) [PLN/MWh] Wolumen [MW] Kurs jednolity [EUR/MWh] Kurs jednolity [PLN/MWh] Wolumen [MW] Wolumen kupna [MW] Wolumen sprzedaży ",
-        "ing II Łącznie notowania Data dostawy Typ instrumentu Kurs [PLN/MWh] Wolumen [MW] Kurs (średnioważony) [PLN/MWh] Wolumen [MW] Kurs jednolity [EUR/MWh] Kurs jednolity [PLN/MWh] Wolumen [MW] Wolumen kupna [MW]",
-        "strumentu Kurs [PLN/MWh] Wolumen [MW] Kurs (średnioważony) [PLN/MWh] Wolumen [MW] Kurs jednolity [EUR/MWh] Kurs jednolity [PLN/MWh] Wolumen [MW] Wolumen kupna [MW] Wolumen sprzedaży [MW] Kurs min. [PLN/MWh] "
-      ]
+      "error": "ConnectionError"
     },
     {
       "id": "power_otf",
       "url": "https://tge.pl/energia-elektryczna-otf",
-      "status": 200,
-      "len": 50539,
-      "tables": 0,
-      "title": "TGE - Kontrakty terminowe",
-      "csv_xlsx_links": [],
-      "hits": []
+      "error": "ConnectionError"
     },
     {
       "id": "gas_otf",
       "url": "https://tge.pl/gaz-otf",
-      "status": 200,
-      "len": 50331,
-      "tables": 0,
-      "title": "TGE - Kontrakty terminowe",
-      "csv_xlsx_links": [],
-      "hits": []
+      "error": "ConnectionError"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T00:07:09+00:00",
+ "fetched_utc": "2026-12-21T06:29:17+00:00",
  "start": "2020-01-01",
  "agsi_recent": [
   {
@@ -54,12 +54,6 @@
    "page": 9,
    "status": 200,
    "len": 69239
-  }
- ],
- "agsi_empty": [
-  {
-   "page": 9,
-   "head": "{\"last_page\":9,\"total\":0,\"dataset\":\"\",\"gas_day\":\"2026-12-19\",\"data\":[]}"
   }
  ],
  "agsi": {

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 00:06 UTC",
+ "generated": "2026-12-21 06:29 UTC",
  "eua": {
   "2026-12-14": 80.86,
   "2026-12-11": 81.04,
@@ -14956,7 +14956,7 @@
   {
    "item": "brent",
    "ok": false,
-   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-20 18:32 UTC 수집분)"
+   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-21 00:06 UTC 수집분)"
   },
   {
    "item": "월평균 fuel_monthly",
@@ -14970,23 +14970,23 @@
   },
   {
    "item": "TGE gas_rdn",
-   "ok": true,
-   "note": "len=70961 표=2 키워드=10"
+   "ok": false,
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_rdn",
-   "ok": true,
-   "note": "len=388026 표=1 키워드=5"
+   "ok": false,
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_otf",
-   "ok": true,
-   "note": "len=50539 표=0 키워드=0"
+   "ok": false,
+   "note": "ConnectionError"
   },
   {
    "item": "TGE gas_otf",
-   "ok": true,
-   "note": "len=50331 표=0 키워드=0"
+   "ok": false,
+   "note": "ConnectionError"
   }
  ]
 }
