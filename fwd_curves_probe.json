@@ -1,23 +1,18 @@
 {
- "fetched_utc": "2026-12-22T06:25:30+00:00",
+ "fetched_utc": "2026-12-23T06:21:33+00:00",
  "log": [
   {
    "tag": "ttf cookies",
    "names": [
-    "__cf_bm",
-    "_cfuvid"
+    "__cf_bm"
    ]
   },
   {
    "tag": "ttf page",
-   "status": 200,
-   "len": 123375,
-   "productId": [
-    "4331"
-   ],
-   "hubId": [
-    "7979"
-   ]
+   "status": 403,
+   "len": 4542,
+   "productId": [],
+   "hubId": []
   },
   {
    "tag": "ttf",
@@ -49,20 +44,15 @@
   {
    "tag": "eua cookies",
    "names": [
-    "__cf_bm",
-    "_cfuvid"
+    "__cf_bm"
    ]
   },
   {
    "tag": "eua page",
-   "status": 200,
-   "len": 93310,
-   "productId": [
-    "390"
-   ],
-   "hubId": [
-    "564"
-   ]
+   "status": 403,
+   "len": 4542,
+   "productId": [],
+   "hubId": []
   },
   {
    "tag": "eua",
