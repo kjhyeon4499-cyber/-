@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-26T06:08:39+00:00",
+ "fetched_utc": "2026-12-27T06:08:28+00:00",
  "note": "ENTSO-E A80 발전기 정지 공시. 하루 정지 MW = 그날 겹치는 정지(발전기당 최대 1건)의 합 → 월평균. 계획=A53, 고장=A54.",
  "months": [
   {
@@ -1823,7 +1823,7 @@
   },
   {
    "month": "2026-12",
-   "days": 25,
+   "days": 26,
    "avg_all_mw": 0.0,
    "avg_planned_mw": 0.0,
    "avg_forced_mw": 0.0,
@@ -2061,7 +2061,7 @@
   {
    "tag": "A80 offset 0",
    "ok": false,
-   "note": "HTTP 401 Unauthorized. Missing or invalid security token."
+   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"54109d4f6832d8b99ce4407572e1c54f\",\"timestamp\":\"2026-12-27T06:09:03.148Z\",\"type\":\"error\",\"m"
   },
   {
    "tag": "A80 offset 0",
@@ -2076,7 +2076,7 @@
   {
    "tag": "A80 offset 0",
    "ok": false,
-   "note": "HTTP 401 Unauthorized. Missing or invalid security token."
+   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"fdaf687b2d18caca76ab035d2a1d5cef\",\"timestamp\":\"2026-12-27T06:10:07.756Z\",\"type\":\"error\",\"m"
   },
   {
    "tag": "A80 offset 0",
@@ -2091,7 +2091,7 @@
   {
    "tag": "A80 offset 0",
    "ok": false,
-   "note": "HTTP 401 Unauthorized. Missing or invalid security token."
+   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"30d3659769bb7990e3858453f4283f9b\",\"timestamp\":\"2026-12-27T06:11:03.541Z\",\"type\":\"error\",\"m"
   },
   {
    "tag": "A80 offset 0",
