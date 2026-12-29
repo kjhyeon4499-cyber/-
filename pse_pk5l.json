@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T06:25:58+00:00",
+ "fetched_utc": "2026-12-29T06:49:29+00:00",
  "source": "PSE raporty.pse.pl API unav-pk5l (Plan Koordynacyjny 5-letni, Remonty)",
  "reason_codes": {
   "RK": "대정비",
@@ -7,7 +7,7 @@
   "RB": "일상 정비",
   "RA": "긴급 정비"
  },
- "rows_total": 337,
+ "rows_total": 339,
  "y2027": [
   {
    "plant": "Pątnów 2",
@@ -118,6 +118,17 @@
    "start": "2026-11-27 00:01:00",
    "end": "2027-02-25 00:00:00",
    "published": "2024-07-02 12:24:10.402"
+  },
+  {
+   "plant": "Rybnik",
+   "unit": "RYB 4-07",
+   "type": "POS",
+   "reason": "WE",
+   "reason_ko": "WE",
+   "state": "AK",
+   "start": "2026-12-11 00:00:00",
+   "end": "2027-01-05 00:00:00",
+   "published": "2026-12-28 12:24:12.560"
   },
   {
    "plant": "Turów",
@@ -340,15 +351,37 @@
    "published": "2026-12-26 11:34:13.844"
   },
   {
+   "plant": "Turów",
+   "unit": "TUR 4-11",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2026-12-28 13:00:00",
+   "end": "2027-01-01 00:00:00",
+   "published": "2026-12-28 10:59:13.185"
+  },
+  {
+   "plant": "Rybnik",
+   "unit": "RYB 4-08",
+   "type": "POS",
+   "reason": "WE",
+   "reason_ko": "WE",
+   "state": "AK",
+   "start": "2026-12-30 08:00:00",
+   "end": "2027-01-05 00:00:00",
+   "published": "2026-12-29 07:46:21.497"
+  },
+  {
    "plant": "Rybnik",
    "unit": "RYB 4-08",
    "type": "POS",
    "reason": "RB",
    "reason_ko": "일상 정비",
-   "state": "AK",
+   "state": "AN",
    "start": "2026-12-31 00:00:00",
    "end": "2027-01-01 00:00:00",
-   "published": "2026-12-21 09:11:13.227"
+   "published": "2026-12-29 07:19:18.349"
   },
   {
    "plant": "Ostrołęka B",
@@ -2912,8 +2945,8 @@
    "reason_ko": "WE",
    "state": "AK",
    "start": "2026-12-11 00:00:00",
-   "end": "2026-12-29 00:00:00",
-   "published": "2026-12-21 08:50:14.471"
+   "end": "2027-01-05 00:00:00",
+   "published": "2026-12-28 12:24:12.560"
   },
   {
    "plant": "Rybnik",
@@ -3989,9 +4022,20 @@
    "reason": "RA",
    "reason_ko": "긴급 정비",
    "state": "AK",
-   "start": "2026-12-28 08:00:00",
+   "start": "2026-12-28 08:03:00",
    "end": "2026-12-28 13:00:00",
-   "published": "2026-12-28 06:33:14.057"
+   "published": "2026-12-28 08:12:18.964"
+  },
+  {
+   "plant": "Turów",
+   "unit": "TUR 4-11",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2026-12-28 13:00:00",
+   "end": "2027-01-01 00:00:00",
+   "published": "2026-12-28 10:59:13.185"
   },
   {
    "plant": "Opole",
@@ -4000,9 +4044,20 @@
    "reason": "RB",
    "reason_ko": "일상 정비",
    "state": "AK",
-   "start": "2026-12-29 00:00:00",
+   "start": "2026-12-29 00:04:00",
    "end": "2026-12-31 00:00:00",
-   "published": "2026-12-27 14:25:16.521"
+   "published": "2026-12-29 00:15:44.039"
+  },
+  {
+   "plant": "Karolin 2",
+   "unit": "KAR_1S03",
+   "type": "POS",
+   "reason": "RA",
+   "reason_ko": "긴급 정비",
+   "state": "AK",
+   "start": "2026-12-29 17:01:00",
+   "end": "2026-12-31 00:00:00",
+   "published": "2026-12-28 10:46:16.832"
   },
   {
    "plant": "Rybnik",
@@ -4012,8 +4067,8 @@
    "reason_ko": "WE",
    "state": "AK",
    "start": "2026-12-30 08:00:00",
-   "end": "2026-12-31 00:00:00",
-   "published": "2026-12-21 11:06:16.076"
+   "end": "2027-01-05 00:00:00",
+   "published": "2026-12-29 07:46:21.497"
   },
   {
    "plant": "Rybnik",
@@ -4021,10 +4076,10 @@
    "type": "POS",
    "reason": "RB",
    "reason_ko": "일상 정비",
-   "state": "AK",
+   "state": "AN",
    "start": "2026-12-31 00:00:00",
    "end": "2027-01-01 00:00:00",
-   "published": "2026-12-21 09:11:13.227"
+   "published": "2026-12-29 07:19:18.349"
   }
  ],
  "states": [
@@ -4058,7 +4113,7 @@
   {
    "from": "2026-12-16",
    "to": "2027-01-01",
-   "rows": 75
+   "rows": 77
   },
   {
    "from": "2027-01-01",
