@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-29T06:49:29+00:00",
+ "fetched_utc": "2026-12-30T06:18:30+00:00",
  "note": "ENTSO-E A80 발전기 정지 공시. 하루 정지 MW = 그날 겹치는 정지(발전기당 최대 1건)의 합 → 월평균. 계획=A53, 고장=A54.",
  "months": [
   {
@@ -1823,7 +1823,7 @@
   },
   {
    "month": "2026-12",
-   "days": 28,
+   "days": 29,
    "avg_all_mw": 0.0,
    "avg_planned_mw": 0.0,
    "avg_forced_mw": 0.0,
@@ -2066,7 +2066,7 @@
   {
    "tag": "A80 offset 0",
    "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"814c5dea4978697d02fe45cf4cf219d1\",\"timestamp\":\"2026-12-29T06:50:11.098Z\",\"type\":\"error\",\"m"
+   "note": "HTTP 401 Unauthorized. Missing or invalid security token."
   },
   {
    "tag": "A80 offset 0",
