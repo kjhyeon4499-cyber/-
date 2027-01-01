@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 18:27 UTC",
+ "generated": "2027-01-01 06:24 UTC",
  "eua": {
   "2026-12-14": 80.86,
   "2026-12-11": 81.04,
@@ -14973,6 +14973,11 @@
    "note": "214일 | EU ETS1: 날짜열1 가격열6(prices auction price €/tco2) 사용214 제외0"
   },
   {
+   "item": "EUA emission-spot-primary-market-auction-report-2027-data.xlsx",
+   "ok": false,
+   "note": "HTTP 404 len=196"
+  },
+  {
    "item": "브렌트 EIA",
    "ok": false,
    "note": "HTTP 403"
@@ -14980,7 +14985,7 @@
   {
    "item": "brent",
    "ok": false,
-   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-31 06:23 UTC 수집분)"
+   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-31 18:27 UTC 수집분)"
   },
   {
    "item": "월평균 fuel_monthly",

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-31T06:21:23+00:00",
+ "fetched_utc": "2027-01-01T06:22:11+00:00",
  "note": "ENTSO-E A80 발전기 정지 공시. 하루 정지 MW = 그날 겹치는 정지(발전기당 최대 1건)의 합 → 월평균. 계획=A53, 고장=A54.",
  "months": [
   {
@@ -1823,7 +1823,7 @@
   },
   {
    "month": "2026-12",
-   "days": 30,
+   "days": 31,
    "avg_all_mw": 0.0,
    "avg_planned_mw": 0.0,
    "avg_forced_mw": 0.0,
@@ -2050,9 +2050,244 @@
      "planned_by_fuel": {}
     }
    }
+  },
+  {
+   "month": "2027-01",
+   "days": 0,
+   "avg_all_mw": null,
+   "avg_planned_mw": null,
+   "avg_forced_mw": null,
+   "planned_by_fuel_mw": {},
+   "outages": 0,
+   "revisions": [],
+   "n_revised": 0,
+   "daily": {
+    "2027-01-01": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-02": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-03": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-04": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-05": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-06": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-07": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-08": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-09": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-10": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-11": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-12": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-13": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-14": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-15": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-16": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-17": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-18": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-19": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-20": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-21": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-22": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-23": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-24": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-25": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-26": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-27": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-28": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-29": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-30": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    },
+    "2027-01-31": {
+     "n": 0,
+     "all": 0.0,
+     "planned": 0.0,
+     "forced": 0.0,
+     "planned_by_fuel": {}
+    }
+   }
   }
  ],
  "diag": [
+  {
+   "tag": "A80 offset 0",
+   "ok": false,
+   "note": "HTTP 401 Unauthorized. Missing or invalid security token."
+  },
   {
    "tag": "A80 offset 0",
    "ok": false,
