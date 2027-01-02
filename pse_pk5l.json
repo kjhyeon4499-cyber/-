@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2027-01-01T06:22:11+00:00",
+ "fetched_utc": "2027-01-02T06:08:24+00:00",
  "source": "PSE raporty.pse.pl API unav-pk5l (Plan Koordynacyjny 5-letni, Remonty)",
  "reason_codes": {
   "RK": "대정비",
@@ -402,8 +402,8 @@
    "reason_ko": "긴급 정비",
    "state": "AK",
    "start": "2026-12-31 15:16:00",
-   "end": "2027-01-03 00:00:00",
-   "published": "2026-12-31 15:38:17.605"
+   "end": "2027-01-04 00:00:00",
+   "published": "2027-01-02 06:24:17.720"
   },
   {
    "plant": "Jaworzno 3",
@@ -499,10 +499,10 @@
    "type": "POS",
    "reason": "RB",
    "reason_ko": "일상 정비",
-   "state": "AK",
+   "state": "AN",
    "start": "2027-01-04 00:00:00",
    "end": "2027-02-09 00:00:00",
-   "published": "2026-12-02 08:44:11.181"
+   "published": "2027-01-01 09:08:13.526"
   },
   {
    "plant": "Pątnów 2",
@@ -4243,8 +4243,8 @@
    "reason_ko": "긴급 정비",
    "state": "AK",
    "start": "2026-12-31 15:16:00",
-   "end": "2027-01-03 00:00:00",
-   "published": "2026-12-31 15:38:17.605"
+   "end": "2027-01-04 00:00:00",
+   "published": "2027-01-02 06:24:17.720"
   }
  ],
  "states": [

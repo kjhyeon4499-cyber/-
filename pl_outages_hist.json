@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2027-01-01T06:22:11+00:00",
+ "fetched_utc": "2027-01-02T06:08:24+00:00",
  "note": "ENTSO-E A80 발전기 정지 공시. 하루 정지 MW = 그날 겹치는 정지(발전기당 최대 1건)의 합 → 월평균. 계획=A53, 고장=A54.",
  "months": [
   {
@@ -2053,10 +2053,10 @@
   },
   {
    "month": "2027-01",
-   "days": 0,
-   "avg_all_mw": null,
-   "avg_planned_mw": null,
-   "avg_forced_mw": null,
+   "days": 1,
+   "avg_all_mw": 0.0,
+   "avg_planned_mw": 0.0,
+   "avg_forced_mw": 0.0,
    "planned_by_fuel_mw": {},
    "outages": 0,
    "revisions": [],
